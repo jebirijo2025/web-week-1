@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible and SEO-Friendly Web Page</title>
+  <meta name="description" content="An example of a semantic, accessible, and SEO-optimized HTML5 web page built without CSS or JavaScript.">
+  <meta name="keywords" content="HTML5, accessibility, SEO, semantic HTML, web design">
+  <meta name="author" content="Your Name">
+  <link rel="canonical" href="https://www.example.com/">
+</head>
+<body>
+
+  <header>
+    <h1>Accessible and SEO-Friendly HTML5 Page</h1>
+    <p>This simple web page demonstrates semantic HTML5 structure, accessibility best practices, and basic SEO principles.</p>
+
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="about">
+      <h2>About This Page</h2>
+      <p>This page uses only semantic HTML5 elements to ensure both accessibility and clarity for search engines. No CSS or JavaScript is included, focusing purely on structure and meaning.</p>
+    </article>
+
+    <section id="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">Key Features</h2>
+      <ul>
+        <li>Uses semantic HTML5 elements for clear structure.</li>
+        <li>Includes accessibility enhancements such as proper landmarks and labels.</li>
+        <li>Follows a logical heading hierarchy for readability and SEO.</li>
+        <li>Contains descriptive metadata for search optimization.</li>
+      </ul>
+    </section>
+
+    <aside aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Helpful Resources</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs: HTML</a></li>
+        <li><a href="https://www.w3.org/WAI/standards-guidelines/" target="_blank" rel="noopener">W3C Accessibility Guidelines</a></li>
+      </ul>
+    </aside>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <form aria-describedby="form-desc">
+        <p id="form-desc">Please fill out the form below to get in touch with us.</p>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required aria-required="true">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required aria-required="true">
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <time datetime="2025-10-04">2025</time> Accessible Web Example. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
